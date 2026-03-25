@@ -32,11 +32,12 @@ For Wallet apps, this SDK provides an API contract and support library for acces
 **Important note: this Seed Vault simulator does not provide secure transaction signing, and should not be used for any purposes other than development and testing of Wallet apps.**
 
 ### Solana dApp Store
-_Planned_
+_LIVE_
 
-The Solana dApp Store is an alternate app distribution system, well suited to distributing apps developed by the Solana ecosystem. It will provide a distribution channel for apps that want to establish direct relationships with their customers, without other app stores’ rules restricting the relationship or seeking a large revenue share. The goal of the Solana dApp Store is to empower the Solana community to eventually play a key role in managing the contents of this app store.
+The Solana dApp Store is an alternate app distribution system, well suited to distributing apps developed by the Solana ecosystem. It provides a distribution channel for apps that want to establish direct relationships with their customers, without other app stores’ rules restricting the relationship or seeking a large revenue share. The goal of the Solana dApp Store is to empower the Solana community to eventually play a key role in managing the contents of this app store.
 
-For app developers, we will be updating this SDK to include publishing tools and instructions for preparing and submitting your apps for inclusion in the Solana dApp Store catalog. Watch this space for future developments!
+Developers can publish their apps using the official guide:
+https://github.com/solana-mobile/dapp-publishing
 
 ### Solana Pay for Android
 https://github.com/solana-mobile/solana-pay-android-sample
